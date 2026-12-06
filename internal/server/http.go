@@ -107,6 +107,7 @@ func Run(cfg *config.Config, stop <-chan os.Signal) error {
 					tls.TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305,
 				},
 				CurvePreferences: []tls.CurveID{
+					tls.X25519MLKEM768,
 					tls.X25519,
 					tls.CurveP256,
 				},
